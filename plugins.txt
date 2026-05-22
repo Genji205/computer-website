@@ -1,0 +1,10 @@
+[
+  'vue-loader',
+  'feature-flags',
+  'define',
+  'case-sensitive-paths',
+  'friendly-errors',
+  'html',
+  'copy',
+  'eslint'
+]

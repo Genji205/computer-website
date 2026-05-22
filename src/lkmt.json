@@ -1,0 +1,327 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "ten": "Nguyễn Văn A",
+      "email": "a@gmail.com",
+      "matkhau": "123456",
+      "sodt": "0123456789",
+      "diachi": "Hà Nội"
+    },
+    {
+      "id": "2",
+      "ten": "Trần Thị B",
+      "email": "b@gmail.com",
+      "matkhau": "123456",
+      "sodt": "0987654321",
+      "diachi": "TP.HCM"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "tendm": "CPU"
+    },
+    {
+      "id": "2",
+      "tendm": "RAM"
+    },
+    {
+      "id": "3",
+      "tendm": "Ổ cứng"
+    },
+    {
+      "id": "4",
+      "tendm": "Card đồ họa"
+    },
+    {
+      "id": "5",
+      "tendm": "Mainboard"
+    },
+    {
+      "id": "6",
+      "tendm": "Nguồn"
+    },
+    {
+      "id": "7",
+      "tendm": "Case"
+    },
+    {
+      "id": "10",
+      "tendm": "Tản"
+    },
+    {
+      "id": "11",
+      "tendm": "PC"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "tensp": "Bộ vi xử lý Intel Core i5 12400F / 2.5GHz Turbo 4.4GHz / 6 Nhân 12 Luồng / 18MB / LGA 1700",
+      "gia": 4790000,
+      "category_id": 1,
+      "hinh": "https://product.hstatic.net/200000722513/product/12th_m35582_ang01_right_v01_1280x1280_0d8d3bea75e8441f855b246eba0b7b8a_0408a83a76ea494483b6be84c13f6f35_master.png",
+      "mota": "CPU 6 nhân 12 luồng, phù hợp gaming",
+      "tonkho": 16,
+      "giagoc": 5500000,
+      "thongso": {
+        "Thương hiệu": "Intel",
+        "Dòng CPU": "Core i5",
+        "Socket": "LGA 1700",
+        "Số nhân": "6",
+        "Số luồng": "12",
+        "Tốc độ cơ bản": "2.5 GHz",
+        "Tốc độ tối đa": "4.4 GHz",
+        "Bộ nhớ đệm": "18MB",
+        "Bảo hành": "36 tháng"
+      }
+    },
+    {
+      "id": "2",
+      "tensp": "Bộ vi xử lý AMD Ryzen 5 5600X / 3.7GHz Boost 4.6GHz / 6 nhân 12 luồng / 32MB / AM4",
+      "gia": 4200000,
+      "category_id": 1,
+      "hinh": "https://product.hstatic.net/200000722513/product/3-7ghz-boost-4-6ghz-6-nhan-12-luong-6_167f2550f47e49498dbbcbc955278ecc_6433636327b747c9ad3175496d4b73e7_master.jpg",
+      "mota": "Hiệu năng cao cho gaming và làm việc",
+      "tonkho": 19,
+      "giagoc": 4800000,
+      "thongso": {
+        "Thương hiệu": "AMD",
+        "Dòng CPU": "Ryzen 5",
+        "Socket": "AM4",
+        "Số nhân": "6",
+        "Số luồng": "12",
+        "Tốc độ cơ bản": "3.7 GHz",
+        "Tốc độ tối đa": "4.6 GHz",
+        "Bộ nhớ đệm": "32MB",
+        "Bảo hành": "36 tháng"
+      }
+    },
+    {
+      "id": "3",
+      "tensp": "Ram Corsair Vengeance LPX 16GB 3200MHz DDR4 (CMK16GX4M1E3200C16)",
+      "gia": 4490000,
+      "category_id": 2,
+      "hinh": "https://cdn.hstatic.net/products/200000722513/earvn-ram-corsair-vengeance-lpx-16gb-3200mhz-ddr4-cmk16gx4m1e3200c16-1_c13698bde1ce4ba7946fdbbe32cf7fd4_master.png",
+      "mota": "RAM 3200MHz hiệu năng ổn định",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "4",
+      "tensp": "Ổ Cứng SSD Samsung 970 Evo Plus 500Gb PCIe NVMe M.2",
+      "gia": 2190000,
+      "category_id": 3,
+      "hinh": "https://product.hstatic.net/200000722513/product/970evo_500gb_plus_gearvn_ba48ea227ab34e799b731eedec5884ba_master.png",
+      "mota": "SSD NVMe tốc độ cao",
+      "tonkho": 20,
+      "giagoc": 2690000,
+      "thongso": {
+        "Thương hiệu": "Samsung",
+        "Chuẩn kết nối": "M.2 NVMe",
+        "Dung lượng": "500GB",
+        "Tốc độ đọc": "3500 MB/s",
+        "Tốc độ ghi": "3200 MB/s",
+        "Bảo hành": "60 tháng"
+      }
+    },
+    {
+      "id": "5",
+      "tensp": "Ổ Cứng HDD WD 1TB Blue",
+      "gia": 2690000,
+      "category_id": 3,
+      "hinh": "https://product.hstatic.net/200000722513/product/hdd_wd_1tb_blue_49be34c078ab458fabd383b7efb3af02_1b8b4292c27b4f3483664b5777dd2a5d_master.jpg",
+      "mota": "Ổ cứng lưu trữ dung lượng lớn",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "6",
+      "tensp": "Card màn hình ASUS Dual GeForce RTX 3060 OC Edition 12GB V2 (DUAL-RTX3060-O12G-V2)",
+      "gia": 7890000,
+      "category_id": 4,
+      "hinh": "https://product.hstatic.net/200000722513/product/dual-rtx3060-o12g-01_303eda4235a448c1b6993819a6009141_4ef40d3eba3444b09070dccc38fd681d_master.jpg",
+      "mota": "Card đồ họa mạnh cho gaming",
+      "tonkho": 20,
+      "thongso": {
+        "Thương hiệu": "ASUS",
+        "GPU": "GeForce RTX 3060",
+        "VRAM": "12GB GDDR6",
+        "Nguồn đề xuất": "650W",
+        "Bảo hành": "36 tháng"
+      }
+    },
+    {
+      "id": "7",
+      "tensp": "Bo mạch chủ ASUS TUF GAMING B760M-PLUS WIFI DDR4",
+      "gia": 3990000,
+      "category_id": 5,
+      "hinh": "https://product.hstatic.net/200000722513/product/-asus-tuf-gaming-b760m-plus-wifi-d4-1_d9c072631509461c8fd880c9e48b9344_3547fd3988ef4d41beb979299a72fad9_master.png",
+      "mota": "Hỗ trợ CPU Intel Gen 12",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "8",
+      "tensp": "Nguồn Cooler Master MWE 650 Bronze V2 650W",
+      "gia": 1390000,
+      "category_id": 6,
+      "hinh": "https://ictsaigon.com.vn/storage/cooler-master-bronze-650w.webp",
+      "mota": "Nguồn máy tính bền bỉ, hiệu suất 80 Plus Bronze",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "9",
+      "tensp": "Tản nhiệt khí Cooler Master Hyper 212 Black Edition",
+      "gia": 760000,
+      "category_id": 10,
+      "hinh": "https://product.hstatic.net/200000722513/product/gvn_212_black_edition_3f67a458aebb496ca548ab8ca93265e8_9985235a29de411981ff92ff4b319686_master.jpg",
+      "mota": "Tản nhiệt hiệu quả, giảm nhiệt cho CPU gaming",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "10",
+      "tensp": "Vỏ máy NZXT H510 Flow White",
+      "gia": 2990000,
+      "category_id": 7,
+      "hinh": "https://product.hstatic.net/200000722513/product/0341_37ebf3cd1275f78b3c0a206521620ab8_c7ae95e98be84adc92d2d8427328ee7c_4c9fdc9ac3454da0b54f43aa56dd9ed9_master.jpg",
+      "mota": "Vỏ PC đẹp, thoáng khí, dễ nâng cấp",
+      "tonkho": 20,
+      "thongso": {
+        "Bảo hành": "Đang cập nhật"
+      }
+    },
+    {
+      "id": "11",
+      "tensp": "PC MSI i5-3060 (i5-12400F, RTX 3060 12G, Ram 32GB DDR5, SSD 512GB, 650W, WIN11)",
+      "gia": 21900000,
+      "category_id": 11,
+      "hinh": "https://bizweb.dktcdn.net/thumb/grande/100/329/122/products/pc-st-msi-i5-3060.jpg?v=1754758879707",
+      "mota": "Bộ PC gaming hoàn chỉnh, lắp sẵn, chạy mượt game và đồ họa",
+      "tonkho": 20,
+      "giagoc": 25000000,
+      "thongso": {
+        "CPU": "Intel Core i5 12400F",
+        "VGA": "RTX 3060 12GB",
+        "RAM": "16GB DDR4 3200MHz",
+        "SSD": "512GB NVMe",
+        "Nguồn": "650W Bronze",
+        "Bảo hành": "12 tháng toàn bộ máy"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "user_id": 1,
+      "customer_name": "Nguyễn Văn A",
+      "customer_phone": "0123456789",
+      "customer_email": "a@gmail.com",
+      "customer_address": "Hà Nội",
+      "total": 5500000,
+      "trangthai": "Đã thanh toán",
+      "ngayhd": "2026-04-20T13:24:40.608Z",
+      "payment_method": "cash",
+      "id": "q_aLKHgPDtw"
+    },
+    {
+      "user_id": 1,
+      "customer_name": "tu",
+      "customer_phone": "0909375097",
+      "customer_email": "tu@gmail.com",
+      "customer_address": "hoc mon",
+      "total": 5500000,
+      "trangthai": "Đã thanh toán",
+      "ngayhd": "2026-04-22T08:10:28.191Z",
+      "payment_method": "bank",
+      "id": "IxKCzrGKSuM"
+    },
+    {
+      "user_id": 1,
+      "customer_name": "tu",
+      "customer_phone": "09645573609",
+      "customer_email": "tu@gmail.com",
+      "customer_address": "hoc mon",
+      "total": 5500000,
+      "trangthai": "Đã thanh toán",
+      "ngayhd": "2026-04-23T06:18:25.370Z",
+      "payment_method": "bank",
+      "id": "ujNPXdImSRM"
+    },
+    {
+      "user_id": 1,
+      "customer_name": "tu",
+      "customer_phone": "894347834",
+      "customer_email": "tu@gmail.com",
+      "customer_address": "hoc mon",
+      "total": 4800000,
+      "trangthai": "Đã thanh toán",
+      "ngayhd": "2026-04-23T07:18:34.570Z",
+      "payment_method": "bank",
+      "id": "v5VICcS2YMM"
+    },
+    {
+      "user_id": 1,
+      "customer_name": "tu",
+      "customer_phone": "0903746384",
+      "customer_email": "hjds@gmail.com",
+      "customer_address": "hcm",
+      "total": 5500000,
+      "trangthai": "Đã thanh toán",
+      "ngayhd": "2026-05-19T04:39:35.091Z",
+      "payment_method": "bank",
+      "id": "XHuv_Rmtq_4"
+    }
+  ],
+  "order_details": [
+    {
+      "order_id": "q_aLKHgPDtw",
+      "product_id": "1",
+      "soluong": 1,
+      "price": 5500000,
+      "id": "qh-atvB_Q58"
+    },
+    {
+      "order_id": "IxKCzrGKSuM",
+      "product_id": "1",
+      "soluong": 1,
+      "price": 5500000,
+      "id": "XtmxFRa4OKQ"
+    },
+    {
+      "order_id": "ujNPXdImSRM",
+      "product_id": "1",
+      "soluong": 1,
+      "price": 5500000,
+      "id": "wOT1IjU8pKg"
+    },
+    {
+      "order_id": "v5VICcS2YMM",
+      "product_id": "2",
+      "soluong": 1,
+      "price": 4800000,
+      "id": "m55EBG_3XNs"
+    },
+    {
+      "order_id": "XHuv_Rmtq_4",
+      "product_id": "1",
+      "soluong": 1,
+      "price": 5500000,
+      "id": "1ECLW9jmSPg"
+    }
+  ],
+  "cart": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
